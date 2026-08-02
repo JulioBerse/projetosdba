@@ -1,0 +1,94 @@
+{
+	"folders": {},
+	"connections": {
+		"mysql8-19fc0152d37-5129641b7e50eeeb": {
+			"provider": "mysql",
+			"driver": "mysql8",
+			"name": "mysql",
+			"save-password": true,
+			"configuration": {
+				"host": "localhost",
+				"port": "3307",
+				"url": "jdbc:mysql://localhost:3307/",
+				"configurationType": "MANUAL",
+				"type": "dev",
+				"closeIdleConnection": true,
+				"provider-properties": {
+					"@dbeaver-show-all-dbs@": "true"
+				},
+				"auth-model": "native"
+			}
+		},
+		"postgres-jdbc-19fc0154b61-f63d739d9d71b92": {
+			"provider": "postgresql",
+			"driver": "postgres-jdbc",
+			"name": "postgres",
+			"save-password": true,
+			"configuration": {
+				"host": "localhost",
+				"port": "5432",
+				"database": "postgres",
+				"url": "jdbc:postgresql://localhost:5432/postgres",
+				"configurationType": "MANUAL",
+				"type": "dev",
+				"closeIdleConnection": true,
+				"properties": {
+					"connectTimeout": "20",
+					"loginTimeout": "20",
+					"escapeSyntaxCallMode": "callIfNoReturn"
+				},
+				"provider-properties": {
+					"@dbeaver-chosen-role@": "",
+					"@dbeaver-show-template-db@": "false",
+					"@dbeaver-show-unavailable-db@": "false",
+					"show-database-statistics": "false",
+					"@dbeaver-read-all-data-types-db@": "false",
+					"read-keys-with-columns": "false",
+					"replace-legacy-timezone": "false",
+					"@dbeaver-use-prepared-statements-db@": "false",
+					"postgresql.dd.plain.string": "false",
+					"postgresql.dd.tag.string": "false",
+					"@dbeaver-show-non-default-db@": "true"
+				},
+				"auth-model": "native"
+			}
+		},
+		"sqlite_jdbc-19fc015606e-589c235ec7adc09c": {
+			"provider": "sqlite",
+			"driver": "sqlite_jdbc",
+			"name": "sqlite1-banco de dados teste ",
+			"save-password": true,
+			"configuration": {
+				"database": "/var/home/julio/Documentos/sqlite",
+				"url": "jdbc:sqlite:/var/home/julio/Documentos/sqlite",
+				"configurationType": "MANUAL",
+				"type": "dev",
+				"closeIdleConnection": true
+			},
+			"extensions": {
+				"ai.assistant": {
+					"confirmed": true,
+					"mcpEnabled": false
+				}
+			}
+		}
+	},
+	"virtual-models": {"sqlite_jdbc-19fc015606e-589c235ec7adc09c":{"@properties":{"erd.diagram.state":{"serialized":"\u003cdiagram version\u003d\"1\" name\u003d\"empty\" time\u003d\"202607191205\"\u003e\u003centities\u003e\u003cdata-source id\u003d\"sqlite_jdbc-19f7a95ae21-680ae752641b0549\"\u003e\u003centity id\u003d\"1\" name\u003d\"rh_controle\" fq-name\u003d\"rh_controle\" order\u003d\"0\" border-width\u003d\"3\" font\u003d\"Sans:12:0\" x\u003d\"40\" y\u003d\"40\"/\u003e\u003centity id\u003d\"2\" name\u003d\"setor\" fq-name\u003d\"setor\" order\u003d\"1\" font\u003d\"Sans:12:0\" x\u003d\"240\" y\u003d\"60\"/\u003e\u003c/data-source\u003e\u003c/entities\u003e\u003crelations\u003e\u003crelation name\u003d\"FK_rh_controle_setor\" fq-name\u003d\"rh_controle.FK_rh_controle_setor\" type\u003d\"fk\" pk-ref\u003d\"2\" fk-ref\u003d\"1\"/\u003e\u003c/relations\u003e\u003c/diagram\u003e"}}}},
+	"connection-types": {
+		"dev": {
+			"name": "Desenvolvimento",
+			"color": "255,255,255",
+			"colorDark": "255,255,255",
+			"description": "Banco de dados de desenvolvimento",
+			"auto-commit": true,
+			"confirm-execute": false,
+			"confirm-data-change": false,
+			"smart-commit": false,
+			"smart-commit-recover": true,
+			"auto-close-transactions": true,
+			"close-transactions-period": 1800,
+			"auto-close-connections": true,
+			"close-connections-period": 14400
+		}
+	}
+}
