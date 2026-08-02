@@ -11,6 +11,7 @@
 				"port": "3307",
 				"url": "jdbc:mysql://localhost:3307/",
 				"configurationType": "MANUAL",
+				"home": "/var/home/julio/.local/share/DBeaverData/workspace6/projetosdba",
 				"type": "dev",
 				"closeIdleConnection": true,
 				"provider-properties": {
